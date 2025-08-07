@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Color Correction & Cinematic Grading</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <div class="header-content">
+          <a href="index.html" class="nav-link">← Back to Table of Contents</a>
+          <h1>Color Correction & Cinematic Grading</h1>
+          <div class="chapter-meta">Chapter 3 • DaVinci Resolve Mastery</div>
+        </div>
+      </div>
+
+      <div class="content">
+        <h2>Understanding Color Theory</h2>
+    <ul>
+      <li><strong>Warm tones</strong> (red/orange) = Energy, heat, passion</li>
+      <li>
+        <strong>Cool tones</strong> (blue/green) = Calm, sad, professional
+      </li>
+      <li><strong>Complementary colors</strong> = Strong visual contrast</li>
+      <li><strong>Analogous colors</strong> = Smooth, blended feel</li>
+    </ul>
+    <p>
+      <a href="https://youtu.be/Qj1FK8n7WgY" target="_blank"
+        >Watch: Color Theory in Film</a
+      >
+    </p>
+
+    <h2>Color Psychology & Mood</h2>
+    <ul>
+      <li>Use <strong>blue + teal</strong> for sci-fi, modern, tech</li>
+      <li><strong>Orange and yellow</strong> add warmth, nostalgia</li>
+      <li><strong>Green</strong> can imply horror, sickness, mystery</li>
+    </ul>
+
+    <h2>Using Scopes</h2>
+    <ul>
+      <li><strong>Waveform</strong> = Exposure levels (left to right)</li>
+      <li><strong>Vectorscope</strong> = Color saturation and balance</li>
+      <li><strong>Histogram</strong> = Light/dark value distribution</li>
+    </ul>
+    <p>
+      <a href="https://youtu.be/UoZ8DA9dYqI" target="_blank"
+        >Watch: How to Read Scopes</a
+      >
+    </p>
+
+    <h2>Color Correction Basics</h2>
+    <ul>
+      <li>Fix <strong>white balance</strong> using the Color Temp slider</li>
+      <li>Adjust <strong>contrast, lift, gamma, gain</strong></li>
+      <li>Use <strong>qualifiers</strong> to isolate specific tones</li>
+      <li>Check skin tones using the vectorscope skin line</li>
+    </ul>
+
+    <h2>Primary & Secondary Corrections</h2>
+    <h3>Primary</h3>
+    <ul>
+      <li>Exposure, contrast, saturation, temperature</li>
+    </ul>
+    <h3>Secondary</h3>
+    <ul>
+      <li>Targeted color tweaks (e.g., just the sky or skin)</li>
+      <li>Using windows (shapes), tracking, or hue vs hue curves</li>
+    </ul>
+
+    <h2>Advanced Color Grading</h2>
+    <ul>
+      <li>Use <strong>nodes</strong> to stack changes modularly</li>
+      <li>Try <strong>LUTs</strong> for base looks, then fine-tune</li>
+      <li>Add film grain, glow, or vignette for mood</li>
+    </ul>
+    <p>
+      <a href="https://youtu.be/zY0RZ2Uvh7c" target="_blank"
+        >Watch: Resolve Grading Tutorial</a
+      >
+    </p>
+
+    <h2>Node-Based Workflow</h2>
+    <ol>
+      <li><strong>Node 1:</strong> Exposure / balance</li>
+      <li><strong>Node 2:</strong> Saturation & temperature</li>
+      <li><strong>Node 3:</strong> Skin isolation</li>
+      <li><strong>Node 4:</strong> Stylization (film look, LUT)</li>
+    </ol>
+
+    <h2>Creating Custom LUTs</h2>
+    <ul>
+      <li>Grade your clip first</li>
+      <li>Right click → Generate LUT (33-point)</li>
+      <li>Save it and reuse across projects</li>
+    </ul>
+    <p>
+      <a href="https://youtu.be/AEpOrGr2V1U" target="_blank"
+        >Watch: Make Your Own LUT</a
+      >
+    </p>
+
+    <h2>Grading Styles</h2>
+    <ul>
+      <li><strong>Hollywood Look</strong> = High contrast, teal & orange</li>
+      <li>
+        <strong>Moody Look</strong> = Low exposure, faded shadows, muted tones
+      </li>
+      <li><strong>Commercial Look</strong> = Bright, sharp, saturated</li>
+    </ul>
+
+    <h2>Round-Trip Workflow (Premiere ↔ Resolve)</h2>
+    <ol>
+      <li>Export XML from Premiere</li>
+      <li>Import XML into Resolve</li>
+      <li>Grade your project</li>
+      <li>Export back with handles or flattened clip</li>
+    </ol>
+
+    <h2>🎬 Practical Project #2</h2>
+    <p>
+      <strong>Task:</strong> Apply a custom color grade to match two different
+      shots
+    </p>
+    <ul>
+      <li>Fix white balance and exposure</li>
+      <li>Match skin tones across clips</li>
+      <li>Apply a consistent cinematic LUT</li>
+      <li>Use scopes to verify consistency</li>
+      <li>Export your own LUT file for future use</li>
+    </ul>
+    <p>
+      <a href="https://youtu.be/o6Hco_I0r_E" target="_blank"
+        >Watch: Matching Shots in Resolve</a
+      >
+    </p>
+
+    </p>
+      </div>
+
+      <div class="footer-nav">
+                <a href="editing-techniques.html">← Previous: Professional Editing Techniques</a>
+        <a href="index.html">Table of Contents</a>
+        <a href="sound-design.html">Next: Audio Engineering & Sound Design →</a>
+      </div>
+    </div>
+  </body>
+</html>

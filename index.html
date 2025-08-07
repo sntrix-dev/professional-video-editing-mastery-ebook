@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Professional Video Editing Mastery</title>
+    <script src="script.js" defer></script>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: #2d3748;
+        line-height: 1.7;
+        min-height: 100vh;
+        padding: 2rem;
+      }
+
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(20px);
+        border-radius: 24px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+      }
+
+      .header {
+        background: linear-gradient(135deg, #1a202c 0%, #2d3748 100%);
+        color: white;
+        padding: 3rem 2rem;
+        text-align: center;
+        position: relative;
+      }
+
+      .header::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="white" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="white" opacity="0.1"/><circle cx="50" cy="10" r="0.5" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+        opacity: 0.3;
+      }
+
+      .header-content {
+        position: relative;
+        z-index: 2;
+      }
+
+      h1 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+        background: linear-gradient(135deg, #fff 0%, #e2e8f0 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+
+      .subtitle {
+        font-size: 1.125rem;
+        font-weight: 400;
+        opacity: 0.9;
+        margin-bottom: 0;
+      }
+
+      .content {
+        padding: 3rem 2rem;
+      }
+
+      h2 {
+        font-size: 1.75rem;
+        font-weight: 600;
+        margin-bottom: 2rem;
+        color: #1a202c;
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+      }
+
+      .chapter-grid {
+        display: grid;
+        gap: 1rem;
+        list-style: none;
+      }
+
+      .chapter-item {
+        background: white;
+        border-radius: 16px;
+        border: 1px solid #e2e8f0;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        overflow: hidden;
+        position: relative;
+      }
+
+      .chapter-item:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        border-color: #667eea;
+      }
+
+      .chapter-link {
+        display: block;
+        padding: 1.5rem;
+        text-decoration: none;
+        color: #2d3748;
+        position: relative;
+        z-index: 2;
+      }
+
+      .chapter-link::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 4px;
+        height: 100%;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        transform: scaleY(0);
+        transition: transform 0.3s ease;
+        transform-origin: bottom;
+      }
+
+      .chapter-item:hover .chapter-link::before {
+        transform: scaleY(1);
+        transform-origin: top;
+      }
+
+      .chapter-number {
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: #667eea;
+        margin-bottom: 0.5rem;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+      }
+
+      .chapter-title {
+        font-size: 1.125rem;
+        font-weight: 600;
+        color: #1a202c;
+        line-height: 1.4;
+      }
+
+      .appendix-item {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        margin-top: 1rem;
+      }
+
+      .appendix-item .chapter-link {
+        color: white;
+      }
+
+      .appendix-item .chapter-number {
+        color: rgba(255, 255, 255, 0.8);
+      }
+
+      .appendix-item .chapter-title {
+        color: white;
+      }
+
+      .appendix-item::before {
+        background: rgba(255, 255, 255, 0.2);
+      }
+
+      @media (max-width: 768px) {
+        body {
+          padding: 1rem;
+        }
+
+        .header {
+          padding: 2rem 1.5rem;
+        }
+
+        h1 {
+          font-size: 2rem;
+        }
+
+        .content {
+          padding: 2rem 1.5rem;
+        }
+
+        .chapter-link {
+          padding: 1.25rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <div class="header-content">
+          <h1>🎬 Professional Video Editing Mastery</h1>
+          <p class="subtitle">
+            The Complete Guide to Cinematic Editing, VFX, Storytelling &
+            Freelance Success
+          </p>
+        </div>
+      </div>
+
+      <div class="content">
+        <h2>📖 Table of Contents</h2>
+        <ul class="chapter-grid">
+          <li class="chapter-item">
+            <a href="getting-started.html" class="chapter-link">
+              <div class="chapter-number">Chapter 1</div>
+              <div class="chapter-title">
+                Getting Started with Video Editing
+              </div>
+            </a>
+          </li>
+          <li class="chapter-item">
+            <a href="editing-techniques.html" class="chapter-link">
+              <div class="chapter-number">Chapter 2</div>
+              <div class="chapter-title">
+                Professional Editing Techniques (Premiere Pro)
+              </div>
+            </a>
+          </li>
+          <li class="chapter-item">
+            <a href="color-grading.html" class="chapter-link">
+              <div class="chapter-number">Chapter 3</div>
+              <div class="chapter-title">
+                Color Correction & Cinematic Grading (DaVinci Resolve)
+              </div>
+            </a>
+          </li>
+          <li class="chapter-item">
+            <a href="sound-design.html" class="chapter-link">
+              <div class="chapter-number">Chapter 4</div>
+              <div class="chapter-title">Audio Engineering & Sound Design</div>
+            </a>
+          </li>
+          <li class="chapter-item">
+            <a href="motion-vfx.html" class="chapter-link">
+              <div class="chapter-number">Chapter 5</div>
+              <div class="chapter-title">
+                Motion Graphics & Basic VFX (After Effects)
+              </div>
+            </a>
+          </li>
+          <li class="chapter-item">
+            <a href="creative-direction.html" class="chapter-link">
+              <div class="chapter-number">Chapter 6</div>
+              <div class="chapter-title">
+                Creative Direction & Pre-production
+              </div>
+            </a>
+          </li>
+          <li class="chapter-item">
+            <a href="typography-graphics.html" class="chapter-link">
+              <div class="chapter-number">Chapter 7</div>
+              <div class="chapter-title">
+                Typography, Graphics & Visual Identity
+              </div>
+            </a>
+          </li>
+          <li class="chapter-item">
+            <a href="workflow-management.html" class="chapter-link">
+              <div class="chapter-number">Chapter 8</div>
+              <div class="chapter-title">Workflow & Project Management</div>
+            </a>
+          </li>
+          <li class="chapter-item">
+            <a href="freelance-strategies.html" class="chapter-link">
+              <div class="chapter-number">Chapter 9</div>
+              <div class="chapter-title">
+                Freelance Success & Business Strategies
+              </div>
+            </a>
+          </li>
+          <li class="chapter-item">
+            <a href="creative-learning.html" class="chapter-link">
+              <div class="chapter-number">Chapter 10</div>
+              <div class="chapter-title">
+                Continuous Learning & Creative Inspiration
+              </div>
+            </a>
+          </li>
+          <li class="chapter-item appendix-item">
+            <a href="appendix.html" class="chapter-link">
+              <div class="chapter-number">Resources</div>
+              <div class="chapter-title">Appendix & Asset Links</div>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </body>
+</html>
